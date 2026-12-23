@@ -136,7 +136,7 @@ export const translations = {
           ],
           type: 'Web Application',
           githubUrl: 'https://github.com/sibinblessen/sibin-blessen-portfolio',
-          liveUrl: 'https://sibinblessen.github.io/'
+          liveUrl: 'https://sibinblessen.com/'
         },
         {
           title: 'College Bus Tracker',
@@ -340,7 +340,7 @@ export const translations = {
           ],
           type: 'Webapplikation',
           githubUrl: 'https://github.com/sibinblessen/sibin-blessen-portfolio',
-          liveUrl: 'https://sibinblessen.github.io/'
+          liveUrl: 'https://sibinblessen.com/'
         },
         {
           title: 'College Bus Tracker',

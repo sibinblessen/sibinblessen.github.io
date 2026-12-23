@@ -57,7 +57,7 @@ jobs:
     steps:
       - name: Check deployed pages and assets
         env:
-          SITE_URL: https://sibinblessen.github.io
+          SITE_URL: https://sibinblessen.com
         run: |
           set -euo pipefail
           for path in / /docs/sibin_blessen_resume.pdf /manifest.json /favicon.svg /sitemap.xml; do

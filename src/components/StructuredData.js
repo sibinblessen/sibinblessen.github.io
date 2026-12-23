@@ -6,13 +6,13 @@ function StructuredData({ language = 'en' }) {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": "https://sibinblessen.github.io/#person",
+    "@id": "https://sibinblessen.com/#person",
     "name": "Sibin Blessen",
     "jobTitle": content.about.position,
     "description": content.metadata.description,
     "inLanguage": language,
-    "url": "https://sibinblessen.github.io/",
-    "image": "https://sibinblessen.github.io/static/media/sibin_blessen_profile_pic.1b4ce095374e0a2310d0.jpg",
+    "url": "https://sibinblessen.com/",
+    "image": "https://sibinblessen.com/static/media/sibin_blessen_profile_pic.1b4ce095374e0a2310d0.jpg",
     "email": "sibinblessen@gmail.com",
     "alumniOf": {
       "@type": "CollegeOrUniversity",
@@ -45,7 +45,7 @@ function StructuredData({ language = 'en' }) {
       "https://www.linkedin.com/in/sibin-blessen/",
       "https://github.com/sibinblessen/"
     ],
-    "mainEntityOfPage": "https://sibinblessen.github.io/"
+    "mainEntityOfPage": "https://sibinblessen.com/"
   };
 
   return (
