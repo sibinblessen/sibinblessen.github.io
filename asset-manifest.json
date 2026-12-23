@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/static/css/main.0e5ba2e7.css",
-    "main.js": "/static/js/main.e1a9995a.js",
+    "main.js": "/static/js/main.b5efb801.js",
     "static/js/453.d358140a.chunk.js": "/static/js/453.d358140a.chunk.js",
     "static/media/sibin_blessen_profile_pic.jpg": "/static/media/sibin_blessen_profile_pic.1b4ce095374e0a2310d0.jpg",
     "index.html": "/index.html",
     "main.0e5ba2e7.css.map": "/static/css/main.0e5ba2e7.css.map",
-    "main.e1a9995a.js.map": "/static/js/main.e1a9995a.js.map",
+    "main.b5efb801.js.map": "/static/js/main.b5efb801.js.map",
     "453.d358140a.chunk.js.map": "/static/js/453.d358140a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0e5ba2e7.css",
-    "static/js/main.e1a9995a.js"
+    "static/js/main.b5efb801.js"
   ]
 }
