@@ -8,7 +8,7 @@ export const THEME_STORAGE_KEY = 'portfolio-theme';
 
 const isTheme = (value) => value === 'dark' || value === 'light';
 
-const getInitialTheme = () => {
+export const getInitialTheme = () => {
   try {
     const storedTheme = window.localStorage.getItem(THEME_STORAGE_KEY);
     if (isTheme(storedTheme)) {
@@ -41,6 +41,7 @@ function App() {
   React.useEffect(() => {
     const content = translations[language].metadata.description;
     document.documentElement.lang = language;
+    delete document.documentElement.dataset.languagePending;
     document.title = translations[language].metadata.title;
 
     const descriptionMeta = document.querySelector('meta[name="description"]');

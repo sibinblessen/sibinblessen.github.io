@@ -12,7 +12,7 @@ function StructuredData({ language = 'en' }) {
     "description": content.metadata.description,
     "inLanguage": language,
     "url": "https://sibinblessen.com/",
-    "image": "https://sibinblessen.com/static/media/sibin_blessen_profile_pic.1b4ce095374e0a2310d0.jpg",
+    "image": "https://sibinblessen.com/social-preview.jpg",
     "email": "sibinblessen@gmail.com",
     "alumniOf": {
       "@type": "CollegeOrUniversity",

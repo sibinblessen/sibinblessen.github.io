@@ -1,4 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react';
+import { renderToString } from 'react-dom/server';
 import App, { THEME_STORAGE_KEY } from './App';
 import { LANGUAGE_STORAGE_KEY } from './i18n';
 
@@ -168,4 +169,16 @@ test('continues rendering when theme storage is unavailable', () => {
 
   expect(screen.getByRole('heading', { name: 'Sibin Blessen' })).toBeInTheDocument();
   expect(document.documentElement).toHaveAttribute('data-theme', 'dark');
+});
+
+test('hydrates the prerendered HTML without mismatches', () => {
+  const consoleError = jest.spyOn(console, 'error').mockImplementation(() => {});
+  const container = document.createElement('div');
+  document.body.appendChild(container);
+  container.innerHTML = renderToString(<App />);
+
+  expect(container.querySelector('h1')).toHaveTextContent('Sibin Blessen');
+  render(<App />, { container, hydrate: true });
+
+  expect(consoleError).not.toHaveBeenCalled();
 });
